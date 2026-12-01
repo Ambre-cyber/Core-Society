@@ -1,0 +1,616 @@
+/* =========================================================
+   DIRECTION ARTISTIQUE CORE SOCIETY — BOIS-COLOMBES
+   Palette : Lin chaud (#F6F3EE), Sable (#EAE3D9),
+             Charbon (#1C1B1A), Bronze / Terracotta (#A66E4E)
+   ========================================================= */
+:root {
+    --bg-cream: #F6F3EE;
+    --bg-sand: #EAE3D9;
+    --white: #FFFFFF;
+    --charcoal: #1C1B1A;
+    --charcoal-soft: #363432;
+    --bronze: #A66E4E;
+    --bronze-dark: #875538;
+    --sage: #6E7B6B;
+    --muted: #6B6661;
+    --border: #DDD5C9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    background-color: var(--bg-cream);
+    color: var(--charcoal);
+    line-height: 1.65;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+h1, h2, h3, .brand-name {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+}
+
+/* =========================================================
+   BANDEAU & NAVIGATION IDENTIQUE SUR LES 6 PAGES
+   ========================================================= */
+.top-banner {
+    background-color: var(--charcoal);
+    color: var(--bg-cream);
+    padding: 0.45rem 5%;
+    font-size: 0.82rem;
+    letter-spacing: 0.5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.banner-link {
+    color: var(--bg-cream);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    font-weight: 500;
+}
+
+header {
+    background-color: var(--bg-cream);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.9rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.logo-box {
+    text-decoration: none;
+    color: var(--charcoal);
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+}
+
+.nav-logo {
+    height: 46px;
+    width: auto;
+    max-width: 140px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+}
+
+.brand-meta {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-name {
+    font-size: 1.4rem;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--charcoal);
+    line-height: 1.1;
+}
+
+.brand-sub {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 1.8px;
+    color: var(--bronze);
+    margin-top: 3px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    flex-wrap: wrap;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: var(--charcoal);
+    font-size: 0.88rem;
+    padding: 0.5rem 0.8rem;
+    border-radius: 4px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+nav ul a:hover,
+nav ul a.active {
+    background-color: var(--bg-sand);
+    color: var(--charcoal);
+}
+
+nav ul a.nav-cta {
+    background-color: var(--charcoal);
+    color: var(--bg-cream);
+    font-weight: 500;
+    margin-left: 0.3rem;
+}
+
+nav ul a.nav-cta:hover,
+nav ul a.nav-cta.active {
+    background-color: var(--bronze);
+    color: var(--white);
+}
+
+/* =========================================================
+   HERO ÉDITORIAL
+   ========================================================= */
+.hero {
+    background-color: var(--bg-sand);
+    border-bottom: 1px solid var(--border);
+    padding: 4rem 1.5rem;
+}
+
+.hero-grid {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.hero-small {
+    text-align: center;
+    padding: 3.2rem 1.5rem;
+}
+
+.hero-small .hero-content {
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+.eyebrow {
+    display: inline-block;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--bronze);
+    margin-bottom: 0.85rem;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: 2.7rem;
+    line-height: 1.18;
+    color: var(--charcoal);
+    margin-bottom: 1rem;
+}
+
+.hero-lead {
+    font-size: 1.05rem;
+    color: var(--charcoal-soft);
+    margin-bottom: 1.8rem;
+    max-width: 580px;
+}
+
+.hero-small .hero-lead {
+    margin: 0 auto;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.hero-image-box {
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background: var(--white);
+}
+
+.hero-image-box img {
+    width: 100%;
+    height: 410px;
+    object-fit: cover;
+    display: block;
+}
+
+/* =========================================================
+   BOUTONS & TAGS
+   ========================================================= */
+.btn {
+    display: inline-block;
+    padding: 0.85rem 1.75rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.92rem;
+    font-weight: 500;
+    letter-spacing: 0.4px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.btn-primary {
+    background-color: var(--charcoal);
+    color: var(--bg-cream);
+}
+
+.btn-primary:hover {
+    background-color: var(--bronze);
+}
+
+.btn-outline {
+    border: 1px solid var(--charcoal);
+    color: var(--charcoal);
+    background: transparent;
+}
+
+.btn-outline:hover {
+    background-color: var(--charcoal);
+    color: var(--bg-cream);
+}
+
+.btn-bronze {
+    background-color: var(--bronze);
+    color: var(--white);
+}
+
+.btn-bronze:hover {
+    background-color: var(--bronze-dark);
+}
+
+.tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1.4px;
+    color: var(--bronze);
+    background-color: var(--bg-sand);
+    padding: 0.25rem 0.7rem;
+    border-radius: 3px;
+    margin-bottom: 0.6rem;
+    font-weight: 600;
+}
+
+/* =========================================================
+   SECTIONS, GRILLES & CARTES
+   ========================================================= */
+main {
+    flex: 1;
+}
+
+.container {
+    max-width: 1120px;
+    margin: 3.5rem auto;
+    padding: 0 1.5rem;
+}
+
+.section-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 2.5rem;
+}
+
+.section-header h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.section-header p {
+    color: var(--muted);
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.6rem;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.6rem;
+}
+
+.centered-grid {
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+.card,
+.content-block {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 2rem;
+}
+
+.content-block {
+    max-width: 980px;
+    margin: 0 auto 2rem;
+}
+
+.card h3,
+.content-block h2,
+.content-block h3 {
+    margin-bottom: 0.75rem;
+    color: var(--charcoal);
+}
+
+.card-num {
+    display: block;
+    font-size: 0.78rem;
+    letter-spacing: 1.5px;
+    color: var(--bronze);
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+}
+
+.split-block {
+    max-width: 980px;
+    margin: 0 auto 2.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.2rem;
+    align-items: center;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 2rem;
+}
+
+.split-block img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+}
+
+/* =========================================================
+   TARIFS & TABLEAUX (COURS + FICHE MARKETING)
+   ========================================================= */
+.price-card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 2rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.price-card.featured {
+    border-color: var(--bronze);
+    background-color: #FCFBF9;
+}
+
+.price-amount {
+    font-family: Georgia, serif;
+    font-size: 2.1rem;
+    color: var(--charcoal);
+    margin: 0.6rem 0;
+}
+
+.price-sub {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 1.2rem;
+}
+
+.price-card ul {
+    list-style: none;
+    text-align: left;
+    margin-bottom: 1.6rem;
+    flex: 1;
+}
+
+.price-card li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--bg-sand);
+    font-size: 0.93rem;
+}
+
+.table-responsive {
+    overflow-x: auto;
+    margin-top: 1rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--white);
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.92rem;
+}
+
+.data-table th {
+    background-color: var(--charcoal);
+    color: var(--bg-cream);
+    padding: 0.9rem 1rem;
+    font-weight: 500;
+}
+
+.data-table td {
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+}
+
+.data-table tr:last-child td {
+    border-bottom: none;
+}
+
+.info-list {
+    margin: 0.7rem 0 0.5rem 1.25rem;
+}
+
+.info-list li {
+    margin-bottom: 0.55rem;
+}
+
+.info-list ul {
+    margin: 0.4rem 0 0.4rem 1.25rem;
+}
+
+/* =========================================================
+   FORMULAIRE D'INSCRIPTION & RGPD
+   ========================================================= */
+.form-box {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 2.5rem;
+    text-align: center;
+}
+
+.forms-embed {
+    margin-top: 2rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+    background: var(--bg-cream);
+}
+
+.forms-embed iframe {
+    width: 100%;
+    height: 760px;
+    border: none;
+    display: block;
+}
+
+.rgpd-box {
+    margin-top: 2rem;
+    padding: 1.1rem 1.3rem;
+    background-color: var(--bg-cream);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--bronze);
+    border-radius: 4px;
+    text-align: left;
+    font-size: 0.87rem;
+    color: var(--muted);
+}
+
+.cta-banner {
+    max-width: 980px;
+    margin: 3rem auto 0;
+    background-color: var(--charcoal);
+    color: var(--bg-cream);
+    padding: 2.2rem 2.5rem;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.cta-banner h3 {
+    font-size: 1.45rem;
+    margin-bottom: 0.3rem;
+}
+
+.cta-banner p {
+    color: #D6CFC5;
+    font-size: 0.95rem;
+}
+
+.map-frame iframe {
+    width: 100%;
+    height: 310px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+footer {
+    background-color: var(--bg-sand);
+    border-top: 1px solid var(--border);
+    margin-top: auto;
+    color: var(--charcoal);
+}
+
+.footer-content {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 2.2rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.footer-links {
+    display: flex;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: var(--charcoal);
+    font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+    color: var(--bronze);
+}
+
+.footer-bottom {
+    background-color: var(--charcoal);
+    color: #BFB8AE;
+    text-align: center;
+    padding: 0.9rem;
+    font-size: 0.82rem;
+}
+
+/* =========================================================
+   RESPONSIVE MOBILE & TABLETTE
+   ========================================================= */
+@media (max-width: 860px) {
+    .hero-grid,
+    .split-block,
+    .grid-3 {
+        grid-template-columns: 1fr;
+    }
+    .hero-image-box img {
+        height: 290px;
+    }
+}
+
+@media (max-width: 720px) {
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+    .hero h1 {
+        font-size: 2.05rem;
+    }
+    .top-banner {
+        flex-direction: column;
+        gap: 0.3rem;
+        text-align: center;
+    }
+}
